@@ -2,7 +2,7 @@
 
 I'm a **Frontend & Backend Developer** passionate about building cool projects and learning new technologies.  
 
-- 💻 **Full-stack development:** React, Next.js, Tailwind CSS, Node.js, Express.js, MongoDB  
+- 💻 **Full-stack development:** React, Next.js, Tailwind CSS, Node.js, Express.js, PostgreSQL, Prisma, MongoDB  
 - 🌱 **Currently learning:** Advanced React & backend patterns  
 - ⚡ **Interests:** Coding challenges, open-source, and coffee ☕  
 - 📫 **Reach me at:** [emre.ertugrul.dev@outlook.com](mailto:emre.ertugrul.dev@outlook.com)
